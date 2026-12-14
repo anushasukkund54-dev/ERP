@@ -1,7 +1,5 @@
-.env
 .venv/
+.venv312/
 __pycache__/
-.pytest_cache/
-*.py[cod]
-.postgres-data/
-runlogs/
+*.pyc
+.env
